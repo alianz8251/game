@@ -1,0 +1,84 @@
+}
+    </style>
+</head>
+<body>
+    <div class="neon-bg"></div>
+    
+    <div class="container">
+        <header>
+            <h1>🎮 دنیای گیم</h1>
+            <p style="color: #0f0; font-size: 1.3em;">بهترین بازی‌ها اینجاست!</p>
+        </header>
+        
+        <!-- جستجو -->
+        <div class="search-box">
+            <input type="text" placeholder="🔍 دنبال چه بازی هستی؟">
+        </div>
+        
+        <!-- فیلترها -->
+        <div class="filters">
+            <button class="filter-btn active">همه</button>
+            <button class="filter-btn">اکشن</button>
+            <button class="filter-btn">مسابقه‌ای</button>
+            <button class="filter-btn">ورزشی</button>
+            <button class="filter-btn">ماجراجویی</button>
+        </div>
+        
+        <!-- لیست بازی‌ها -->
+        <div class="game-grid">
+            <!-- بازی اول -->
+            <div class="game-card">
+                <h2>🎯 God of War</h2>
+                <p>داستان کریتوس در سرزمین خدایان</p>
+                <div style="color: gold; margin-bottom: 15px;">★★★★★ 4.8</div>
+                <button class="btn">اجرا</button>
+            </div>
+            
+            <!-- بازی دوم -->
+            <div class="game-card">
+                <h2>🏎️ Forza 5</h2>
+                <p>سریع‌ترین ماشین‌ها در مکزیک</p>
+                <div style="color: gold; margin-bottom: 15px;">★★★★★ 4.9</div>
+                <button class="btn">اجرا</button>
+            </div>
+            
+            <!-- بازی سوم -->
+            <div class="game-card">
+                <h2>⚽ FIFA 24</h2>
+                <p>فوتبال واقعی با گرافیک عالی</p>
+                <div style="color: gold; margin-bottom: 15px;">★★★★☆ 4.5</div>
+                <button class="btn">اجرا</button>
+            </div>
+            
+            <!-- بازی چهارم -->
+            <div class="game-card">
+                <h2>🧙 The Witcher 3</h2>
+                <p>گرالت و هیولاها در دنیای جادو</p>
+                <div style="color: gold; margin-bottom: 15px;">★★★★★ 4.9</div>
+                <button class="btn">اجرا</button>
+            </div>
+            
+            <!-- بازی پنجم -->
+            <div class="game-card">
+                <h2>🔫 Call of Duty</h2>
+                <p>جنگ مدرن و هیجان‌انگیز</p>
+                <div style="color: gold; margin-bottom: 15px;">★★★★☆ 4.6</div>
+                <button class="btn">اجرا</button>
+            </div>
+            
+            <!-- بازی ششم -->
+            <div class="game-card">
+                <h2>🐎 Red Dead 2</h2>
+                <p>غرب وحشی و ماجراجویی</p>
+                <div style="color: gold; margin-bottom: 15px;">★★★★★ 4.8</div>
+                <button class="btn">اجرا</button>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© ۲۰۲۴ - دنیای گیم | ساخته شده برای تو</p>
+            <p style="margin-top: 10px;">📱 | 💬 | 📺</p>
+        </footer>
+    </div>
+</body>
+</html>
